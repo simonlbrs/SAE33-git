@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2026-11-11" view-index="0" gantt-divider-location="569" resource-divider-location="300" version="3.3.3320" locale="fr_FR">
+    <description/>
+    <view zooming-state="default:2" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="323" order="0"/>
+        <field id="tpd4" name="Date de début" width="121" order="1"/>
+        <field id="tpd5" name="Date de fin" width="124" order="2"/>
+        <field id="tpd15" name="Notes" width="20" order="3"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="210" order="0"/>
+        <field id="1" name="Rôle par défaut" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="3" uid="d1ec1823b4614a2b8102f060fc49d374" name="Gestion de projet et préparation" meeting="true" start="2026-11-23" duration="0" complete="0" expand="true">
+            <depend id="4" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="4" uid="998496f397a847888655bb2f3b022c87" name="outil de suivi(GANTT)" meeting="false" start="2026-11-23" duration="1" complete="0" expand="true">
+            <depend id="2" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="2" uid="54dff8cfc6934c45ba8aa5e26741f45c" name="Intégrer les appliances dans GNS3" meeting="false" start="2026-11-24" duration="1" complete="0" expand="true">
+            <depend id="6" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="6" uid="bdec49ec844a4508a9277c5d618299d0" name="Conception théorique" meeting="false" start="2026-11-25" duration="1" complete="0" expand="true">
+            <depend id="7" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="7" uid="08aff9969f1d48a5a0ead535a0aa9662" name="Réalisation technique sous GNS3" meeting="true" start="2026-11-26" duration="0" complete="0" expand="true">
+            <depend id="8" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="8" uid="885e9d64c3bc41629dfb8d766b98547c" name="V1 : Infrastructure de base et VPN IPsec site-à-site" meeting="false" start="2026-11-26" duration="2" complete="0" expand="true">
+            <depend id="11" type="2" difference="0" hardness="Strong"/>
+            <task id="9" uid="030ae583b8004e7aa8fd1b008844990a" name="Déploiement des LAN et services" meeting="false" start="2026-11-26" duration="1" complete="0" expand="true">
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="10" uid="aba578e9eea344b0a0b07bdd29fb53c1" name="Sécurisation et interconnexion IPsec" meeting="false" start="2026-11-27" duration="1" complete="0" expand="true"/>
+        </task>
+        <task id="11" uid="d90fd5b9e55b4d9fa1b43ab76038b974" name="V2 : Accès nomade VPN SSL/TLS" meeting="false" start="2026-11-30" duration="2" complete="0" expand="true">
+            <depend id="14" type="2" difference="0" hardness="Strong"/>
+            <depend id="17" type="2" difference="0" hardness="Strong"/>
+            <task id="12" uid="c8450bb8bcee4faa925bd3cf0eaa2fca" name="Configuration de l'accès distant" meeting="false" start="2026-11-30" duration="1" complete="0" expand="true">
+                <depend id="13" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="13" uid="bbbe693be6fa4b638b2e170fd8d00a1b" name="Gestion des profils et des droits :" meeting="false" start="2026-12-01" duration="1" complete="0" expand="true"/>
+        </task>
+        <task id="14" uid="5ad725a8a9ee4d6f9d3996dc52e361b3" name="V3 : Cœur de réseau opérateur MPLS" meeting="false" start="2026-12-02" duration="2" complete="0" expand="true">
+            <depend id="19" type="2" difference="0" hardness="Strong"/>
+            <task id="15" uid="fc6894f7a7064be69fb0da7414177b0e" name="Déploiement de l'infrastructure opérateur" meeting="false" start="2026-12-02" duration="1" complete="0" expand="true">
+                <depend id="16" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="16" uid="abd6a35fb4e14b0ab3f3f8803b732aae" name="Intégration et maintien des services" meeting="false" start="2026-12-03" duration="1" complete="0" expand="true"/>
+        </task>
+        <task id="17" uid="d926668d36de4e4ab122a7048de7ee35" name="Transposition et recette sur le banc physique Cisco" meeting="true" start="2026-12-02" duration="0" complete="0" expand="true">
+            <depend id="18" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="18" uid="5e243d17b07f43efb46c6b12824128ef" name="Réalisation en Salle de TP" meeting="false" start="2026-12-02" duration="1" complete="0" expand="true">
+            <depend id="19" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="19" uid="18635ba746b04760b3c7ee5d95e3e682" name="Rédaction du Compte-Rendu / Livrable écrit" meeting="true" start="2026-12-04" duration="0" complete="0" expand="true">
+            <depend id="20" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="20" uid="8626fdb5c86845e1b1870724068dc409" name="choix du sujet" meeting="false" start="2026-12-04" duration="1" complete="0" expand="true">
+            <depend id="21" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="21" uid="57aff0ace9e5407381744a8633ed753f" name="Rédaction du Script et des Métadonnées" meeting="false" start="2026-12-07" duration="1" complete="0" expand="true">
+            <depend id="22" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="22" uid="f8108c65431146fc815c12a663c97b3f" name="Rédaction du contenu détaillé des activités" meeting="false" start="2026-12-08" duration="1" complete="0" expand="true">
+            <depend id="23" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="23" uid="6f0e9afa54e242449b89ae4cf1d46ace" name="Préparation de la présentation finale et soutenance" meeting="true" start="2026-12-09" duration="0" complete="0" expand="true"/>
+        <task id="5" uid="8db05876627546508792e1ebd02719d4" name="Dépôt des livrables" meeting="true" start="2027-01-25" duration="0" complete="0" expand="true"/>
+    </tasks>
+    <resources/>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
